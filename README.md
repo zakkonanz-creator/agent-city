@@ -2,7 +2,9 @@
 
 Your automations, drawn as a city you can fly over and question.
 
-![Agent City demo](docs/screenshot.jpg)
+**[Open the live demo →](https://zakkonanz-creator.github.io/agent-city/)** (a made-up city of 26 agents, runs in your browser)
+
+[![Agent City demo](docs/screenshot.jpg)](https://zakkonanz-creator.github.io/agent-city/)
 
 Every building is one agent, cron job or service. Lit windows mean it ran recently.
 Smoke means it is failing. Scaffolding means you built it and never switched it on.
